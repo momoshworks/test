@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Offline</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    .card {
+      width: 100%;
+      max-width: 340px;
+      background: #1e293b;
+      border: 1px solid rgba(148,163,184,0.2);
+      border-radius: 20px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .dot {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: #6366F122;
+      color: #6366F1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 8px; font-size: 20px; }
+    p { margin: 0 0 22px; color: #94a3b8; font-size: 14px; line-height: 1.5; }
+    a {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 12px;
+      background: #6366F1;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="dot">&#9888;</div>
+    <h1>No Internet Connection</h1>
+    <p>Check your connection and try loading DU again.</p>
+    <a href="https://example.com">Retry</a>
+  </div>
+</body>
+</html>
